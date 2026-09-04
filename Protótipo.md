@@ -1,5 +1,20 @@
 # Protótipo
 
+
+## Protótipo do Menu
+<img width="800" height="528" alt="3f6edf40-60e0-4f5f-a478-4f98162a206d" src="https://github.com/user-attachments/assets/bb772674-4873-4c0d-9f10-e9407ca75e37" />
+
+
+O menu principal será a primeira tela apresentada ao jogador.
+Ele terá as opções:
+
+- Iniciar
+- Sair
+- Menu
+
+
+
+
 ## Esboço da Fase
 
 
