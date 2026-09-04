@@ -2,7 +2,9 @@
 
 ## Esboço da Fase
 
-![Protótipo da fase](prototipo.png)
+
+<img width="1024" height="768" alt="WhatsApp Image 2026-09-04 at 07 38 12" src="https://github.com/user-attachments/assets/c2adcfe5-f65e-4eb2-8996-f67601929d5d" />
+
 
 ## Descrição
 
